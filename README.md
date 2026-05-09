@@ -349,7 +349,7 @@ Fitur dokumentasi:
 
 Demonstrasi penggunaan API secara langsung:
 
-🎥 [Tonton Video Demo](https://link-loom-kamu-disini)
+🎥 [Tonton Video Demo](https://www.loom.com/share/446129f47eba4be5adb3197a872f4b84)
 
 Video mencakup:
 - Login konvensional & Google OAuth
